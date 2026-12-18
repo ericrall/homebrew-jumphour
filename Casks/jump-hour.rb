@@ -1,6 +1,6 @@
 cask "jump-hour" do
-  version "1.2,18"
-  sha256 "be6687b4f136864715f1fece1bc9223144cd48aba93871c2f8791062e139f2f8"
+  version "1.2,19"
+  sha256 "96afe932fb4a5fb6d4897fbf4d29610052471c02586728354ffee239dda09993"
 
   url "https://rall.digital/downloads/jump-hour-#{version.csv.first}.#{version.csv.second}.zip"
   name "jump hour"
